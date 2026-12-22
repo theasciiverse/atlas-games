@@ -61,6 +61,7 @@ jobs:
             build $id darwin  amd64 x86_64-apple-darwin
             build $id darwin  arm64 aarch64-apple-darwin
             build $id windows amd64 x86_64-pc-windows-msvc
+            build $id windows arm64 aarch64-pc-windows-msvc
           done
           ls -l dist
 

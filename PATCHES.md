@@ -35,5 +35,6 @@ collection rule each title gets its own binary, and upstream's own menu
 
 Build: `go build -o build/ ./cmd/...`. Previews: `asciiverse/record-preview.sh`.
 Releases: `.github/workflows/release.yml` on a `v<upstream>-av.<n>` tag builds
-both titles for Linux (x86_64, aarch64, static), macOS and Windows, with .deb,
+both titles for Linux (x86_64, aarch64, static), macOS and Windows (x86_64;
+ARM64 since v0.6.1-av.3, `GOARCH=arm64`), with .deb,
 .rpm, .apk and Arch packages (`asciiverse/nfpm-<id>.yaml`).
